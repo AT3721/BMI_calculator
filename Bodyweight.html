@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Body Weight calculator</title>
+    <style>
+        body {
+            margin: 0;
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background-color: #393943;
+            font-size: 18px;
+        }
+
+        .container {
+            background: white;
+            padding: 30px;
+            border-radius: 15px;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+        }
+
+        h2 {
+            color: red;
+            margin-top: 0;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <h2>Tính chỉ số BMI của bạn</h2>
+        <p><i>Hãy nhập số đo của bạn (metric system)</i></p>
+        <p>Chiều cao <i>(ví dụ: 1.7)</i>:</p>
+        <input id="height" type="text" placeholder="Your height">
+        <p>Cân nặng <i>(ví dụ: 60)</i>:</p>
+        <input id="weight" type="text" placeholder="Your weight">
+        <br>
+        <br>
+        <button id="CalBtn">Tính BMI</button>
+        <p> Chỉ số BMI của bạn là: <span id="result">0</span>.</p>
+        <p> Bạn đang:<span id="current"></span></p>
+    </div>
+    <script src="Bodyweight.js"></script>
+</body>
+
+</html>
